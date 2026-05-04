@@ -1,0 +1,11 @@
+print(5+5)
+print(14//3)
+print(20/4)
+print(3>3)
+print(not (2>3 and 5<5))
+for i in range(2,10,4):
+    print(i)
+x=int(input(""))
+print(x, " this was the input ", x*x, " this is the square ")
+y=input()
+print(type(y))
