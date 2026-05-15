@@ -1,9 +1,3 @@
-class car:
-    def __init__(self):
-        print("obj created")
-    
-    def __del__(self):
-        print("obj deleted")
-    
-c=car()
-del c
+x="dog"
+y="cat"
+print(x+y)
